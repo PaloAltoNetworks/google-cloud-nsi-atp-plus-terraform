@@ -358,7 +358,6 @@ Advanced Threat Prevention Plus (ATP Plus) adds **Frontier Virtual Patching (FVP
 
 ## 1. Acquire the ATP Plus Subscription
 
-* On a **hardware appliance**, acquire a trial license for ATP Plus by following this [KB article](https://knowledgebase.paloaltonetworks.com/articles/en_US/Knowledge/How-to-Activate-Trial-Licenses).
 * On a **VM-Series firewall**, [edit the deployment profile](https://docs.paloaltonetworks.com/vm-series/10-1/vm-series-deployment/license-the-vm-series-firewall/software-ngfw/manage-a-deployment-profile) and select **"Advanced Threat Prevention Plus"**. Make sure you **uncheck "Advanced Threat Prevention"**, because only one can be selected. ATP Plus includes ATP as well, along with the FVP capability. See the example below:
 
 <img src="images/atp_deployment_profile.png" width="100%">
